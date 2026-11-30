@@ -25,8 +25,10 @@ Let K be ANY nonarchimedean local field with finite residue field F_q of charact
 
 ## Steps
 
+- [[programs/weight-monodromy-conjecture/frt_e60ea82e913b|Push the frontier: Weight–Monodromy Conjecture]] `verified` · w60
 - [[programs/weight-monodromy-conjecture/pm-074-formalize|Formalize Weight–Monodromy Conjecture in Lean 4]] `verifying` · w20
 - [[programs/weight-monodromy-conjecture/pm-074-frontier|Map barriers, subcases & attack frontier for Weight–Monodromy Conjecture]] `open` · w30
+- [[programs/weight-monodromy-conjecture/task_57af46300b05d61f|Check the non-split Frobenius sign in explicit elliptic product monodromy]] `verified` · w10
 
 <!-- agihome:end -->
 
